@@ -3,13 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hosted Pay-Per-Call MCP Servers — logunderscoren</title>
+<title>Hosted MCP servers for markets, jobs, papers, sports and tech news</title>
+<meta name="description" content="Five hosted MCP servers for Claude, Cursor, Codex and Windsurf. 34 public sources, no source API keys, pay per call.">
 <style>
   :root { color-scheme: dark; --bg:#0e0f12; --card:#16181d; --fg:#eceef2; --muted:#9aa3b2; --accent:#d95d39; --border:#262a33; }
   body { margin:0; font:15px/1.55 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); }
   main { max-width:920px; margin:0 auto; padding:48px 20px; }
   h1 { font-size:28px; margin:0 0 8px; }
   p.lead { color:var(--muted); margin:0 0 28px; }
+  #setup { margin-bottom:16px; }
+  pre { overflow-x:auto; padding:14px; background:#0b0c0f; border-radius:6px; }
+  pre code { word-break:normal; padding:0; border:0; }
   .grid { display:grid; gap:16px; }
   .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px 20px; }
   .card h2 { font-size:17px; margin:0 0 6px; }
@@ -24,12 +28,24 @@
 </head>
 <body>
 <main>
-  <h1>Hosted Pay-Per-Call MCP Servers</h1>
-  <p class="lead">Five zero-API-key Streamable HTTP MCP servers hosted on Apify Store (<code>logunderscoren</code>). Authenticate with your Apify Bearer token.</p>
+  <h1>Live data for your AI agent</h1>
+  <p class="lead">Five hosted MCP servers for prediction markets, jobs, research papers, sports and tech news. No source API keys. One Apify token connects all five, and Apify's free plan includes $5 of credit a month.</p>
+  <section class="card" id="setup">
+    <h2>Connect Claude Code</h2>
+    <p>Set <code>APIFY_TOKEN</code> in your shell, then connect the jobs server.</p>
+    <pre><code>claude mcp add --transport http remote-jobs \
+    https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp \
+    --header "Authorization: Bearer $APIFY_TOKEN"</code></pre>
+    <div class="links">
+      <a href="https://console.apify.com/settings/integrations">Get your token</a>
+      <a href="https://github.com/logunderscoren/apify-mcp-servers#connect-in-60-seconds">Cursor, Codex and Windsurf setup</a>
+      <a href="https://github.com/logunderscoren/apify-mcp-servers#five-prompts-to-try-first">Prompts to try</a>
+    </div>
+  </section>
   <div class="grid">
     <section class="card">
-      <h2>Prediction Markets &amp; Arbitrage MCP Server</h2>
-      <p>Kalshi, Polymarket, Manifold &amp; Metaculus markets with cross-venue fee-adjusted arbitrage spread detection.</p>
+      <h2>Where do Polymarket and Kalshi disagree?</h2>
+      <p>Matches the same question across venues and subtracts estimated fees. Also covers Manifold and Metaculus. $0.003 per call.</p>
       <code>https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/prediction-markets-arb-mcp">Apify Store</a>
@@ -37,8 +53,8 @@
       </div>
     </section>
     <section class="card">
-      <h2>Remote &amp; Direct ATS Jobs MCP Server</h2>
-      <p>Deduplicated remote job feeds plus Greenhouse, Ashby, Lever, SmartRecruiters &amp; Recruitee boards.</p>
+      <h2>Jobs straight from company boards</h2>
+      <p>Greenhouse, Ashby, Lever, SmartRecruiters and Recruitee, plus 6 remote feeds, deduplicated and scored against your skills. $0.003 per call.</p>
       <code>https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/remote-ats-jobs-mcp">Apify Store</a>
@@ -46,8 +62,8 @@
       </div>
     </section>
     <section class="card">
-      <h2>All-Sports Live Data &amp; Fantasy MCP Server</h2>
-      <p>Live scoreboards, standings, injuries, F1 telemetry &amp; FPL/Sleeper trends from ESPN, NHL, MLB &amp; OpenF1.</p>
+      <h2>Scores, standings and injuries</h2>
+      <p>NBA, NFL, MLB, NHL, Premier League, UFC and F1, plus FPL and Sleeper fantasy trends. From $0.003 per call.</p>
       <code>https://logunderscoren--all-sports-live-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/all-sports-live-mcp">Apify Store</a>
@@ -55,8 +71,8 @@
       </div>
     </section>
     <section class="card">
-      <h2>Academic &amp; Biomedical Research MCP Server</h2>
-      <p>Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref &amp; ClinicalTrials.gov with citation verification.</p>
+      <h2>Check 25 citations in one call</h2>
+      <p>Flags references that need checking. Also searches OpenAlex, arXiv, PubMed, Europe PMC, Crossref and ClinicalTrials.gov. From $0.012 per call.</p>
       <code>https://logunderscoren--academic-biomed-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/academic-biomed-mcp">Apify Store</a>
@@ -64,8 +80,8 @@
       </div>
     </section>
     <section class="card">
-      <h2>Tech News, HN, GitHub &amp; Launches MCP Server</h2>
-      <p>Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters &amp; DEV.to with dedup scoring.</p>
+      <h2>Six tech news sources in one call</h2>
+      <p>Hacker News, GitHub, Product Hunt, Google News, Lobsters and DEV.to, merged and ranked. From $0.004 per call.</p>
       <code>https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/tech-news-launches-mcp">Apify Store</a>
@@ -73,6 +89,7 @@
       </div>
     </section>
   </div>
+  <p>Prices are per tool call. Single-tenant compute adds about $0.05 an hour at 256 MB while a server is awake ($0.20 per compute unit). Servers sleep after 5 idle minutes.</p>
   <footer>
     <a href="https://github.com/logunderscoren/apify-mcp-servers">GitHub catalog &amp; Official MCP Registry manifests</a> ·
     <a href="https://dev.to/logan_donnelly_2016570774/five-pay-per-call-mcp-servers-in-256-mb-python-containers-how-they-work-and-what-they-cost-5eg7">Architecture &amp; pricing write-up</a>
