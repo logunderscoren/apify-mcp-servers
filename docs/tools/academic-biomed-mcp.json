@@ -1,0 +1,138 @@
+{
+  "tools": [
+    {
+      "name": "search_papers",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "sources": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          },
+          "year_from": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "default": null
+          },
+          "limit": {
+            "type": "integer",
+            "default": 10
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "get_paper_by_doi",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "doi": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "doi"
+        ]
+      }
+    },
+    {
+      "name": "get_citation_graph",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "doi_or_openalex_id": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string",
+            "default": "both"
+          },
+          "limit": {
+            "type": "integer",
+            "default": 15
+          }
+        },
+        "required": [
+          "doi_or_openalex_id"
+        ]
+      }
+    },
+    {
+      "name": "search_clinical_trials",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "condition": {
+            "type": "string",
+            "default": ""
+          },
+          "intervention": {
+            "type": "string",
+            "default": ""
+          },
+          "status": {
+            "type": "string",
+            "default": ""
+          },
+          "phase": {
+            "type": "string",
+            "default": ""
+          },
+          "limit": {
+            "type": "integer",
+            "default": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "verify_citations_batch",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "citations"
+        ]
+      }
+    },
+    {
+      "name": "get_sources_health",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sources": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          }
+        }
+      }
+    }
+  ]
+}

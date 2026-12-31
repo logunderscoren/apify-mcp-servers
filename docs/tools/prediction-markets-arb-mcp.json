@@ -1,0 +1,182 @@
+{
+  "tools": [
+    {
+      "name": "search_markets",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "default": ""
+          },
+          "venues": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          },
+          "category": {
+            "type": "string",
+            "default": ""
+          },
+          "min_volume_usd": {
+            "type": "number",
+            "default": 0.0
+          },
+          "max_results_per_venue": {
+            "type": "integer",
+            "default": 10
+          },
+          "include_orderbook": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    },
+    {
+      "name": "get_market_details",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "venue": {
+            "type": "string"
+          },
+          "market_id": {
+            "type": "string"
+          },
+          "include_orderbook": {
+            "type": "boolean",
+            "default": true
+          }
+        },
+        "required": [
+          "venue",
+          "market_id"
+        ]
+      }
+    },
+    {
+      "name": "get_trending_markets",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "venues": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          },
+          "limit_per_venue": {
+            "type": "integer",
+            "default": 10
+          },
+          "category": {
+            "type": "string",
+            "default": ""
+          }
+        }
+      }
+    },
+    {
+      "name": "find_arbitrage_spreads",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "default": ""
+          },
+          "venues": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          },
+          "category": {
+            "type": "string",
+            "default": ""
+          },
+          "min_volume_usd": {
+            "type": "number",
+            "default": 0.0
+          },
+          "min_spread_pct": {
+            "type": "number",
+            "default": 0.5
+          },
+          "min_confidence": {
+            "type": "number",
+            "default": 0.58
+          },
+          "max_results_per_venue": {
+            "type": "integer",
+            "default": 40
+          },
+          "real_money_only": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    },
+    {
+      "name": "compare_event_odds",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "venues": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          },
+          "max_results_per_venue": {
+            "type": "integer",
+            "default": 10
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "name": "get_venue_health",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "venues": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "default": null
+          }
+        }
+      }
+    }
+  ]
+}

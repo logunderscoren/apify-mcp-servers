@@ -1,0 +1,225 @@
+{
+  "tools": [
+    {
+      "name": "search_remote_jobs",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keyword query (title, company, tags, description)."
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional skills list for 0-100 deterministic scoring."
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "remoteok",
+                "remotive",
+                "arbeitnow",
+                "jobicy",
+                "himalayas",
+                "weworkremotely"
+              ]
+            },
+            "description": "Subset of remote feeds to query (defaults to all 6)."
+          },
+          "regionFilter": {
+            "type": "string",
+            "description": "Location/region substring filter (worldwide jobs pass)."
+          },
+          "remoteOnly": {
+            "type": "boolean",
+            "default": true
+          },
+          "maxResults": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "default": 25
+          }
+        }
+      }
+    },
+    {
+      "name": "fetch_company_ats_jobs",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "targets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "enum": [
+                    "greenhouse",
+                    "ashby",
+                    "lever",
+                    "smartrecruiters",
+                    "recruitee"
+                  ]
+                },
+                "slug": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "provider",
+                "slug"
+              ]
+            },
+            "description": "List of {provider, slug} ATS boards to fetch."
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "greenhouse",
+              "ashby",
+              "lever",
+              "smartrecruiters",
+              "recruitee"
+            ],
+            "description": "Convenience single-board provider (used with slug)."
+          },
+          "slug": {
+            "type": "string",
+            "description": "Convenience single-board company slug (used with provider)."
+          },
+          "query": {
+            "type": "string"
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "remoteOnly": {
+            "type": "boolean",
+            "default": false
+          },
+          "maxResults": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "default": 30
+          }
+        }
+      }
+    },
+    {
+      "name": "match_jobs_to_skills",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Required list of target skills (e.g., ['python', 'fastapi', 'aws'])."
+          },
+          "query": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "remoteok",
+                "remotive",
+                "arbeitnow",
+                "jobicy",
+                "himalayas",
+                "weworkremotely"
+              ]
+            }
+          },
+          "atsTargets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "enum": [
+                    "greenhouse",
+                    "ashby",
+                    "lever",
+                    "smartrecruiters",
+                    "recruitee"
+                  ]
+                },
+                "slug": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "provider",
+                "slug"
+              ]
+            }
+          },
+          "minScore": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100,
+            "default": 20
+          },
+          "remoteOnly": {
+            "type": "boolean",
+            "default": false
+          },
+          "maxResults": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100,
+            "default": 25
+          }
+        },
+        "required": [
+          "skills"
+        ]
+      }
+    },
+    {
+      "name": "get_supported_sources",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "get_feed_health",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "remoteok",
+                "remotive",
+                "arbeitnow",
+                "jobicy",
+                "himalayas",
+                "weworkremotely"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

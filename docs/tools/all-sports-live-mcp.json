@@ -1,0 +1,103 @@
+{
+  "tools": [
+    {
+      "name": "get_live_scoreboard",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "league": {
+            "type": "string",
+            "default": "nba"
+          },
+          "date": {
+            "type": "string",
+            "default": ""
+          },
+          "limit": {
+            "type": "integer",
+            "default": 25
+          }
+        }
+      }
+    },
+    {
+      "name": "get_standings",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "league": {
+            "type": "string",
+            "default": "nba"
+          },
+          "limit": {
+            "type": "integer",
+            "default": 40
+          }
+        }
+      }
+    },
+    {
+      "name": "get_sports_news",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "league": {
+            "type": "string",
+            "default": "nba"
+          },
+          "include_injuries": {
+            "type": "boolean",
+            "default": true
+          },
+          "limit": {
+            "type": "integer",
+            "default": 20
+          }
+        }
+      }
+    },
+    {
+      "name": "get_f1_session_intel",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "year": {
+            "type": "integer",
+            "default": 0
+          },
+          "limit": {
+            "type": "integer",
+            "default": 25
+          }
+        }
+      }
+    },
+    {
+      "name": "get_fantasy_trending",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sport": {
+            "type": "string",
+            "default": "all"
+          },
+          "lookback_hours": {
+            "type": "integer",
+            "default": 24
+          },
+          "limit": {
+            "type": "integer",
+            "default": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "get_sources_health",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ]
+}

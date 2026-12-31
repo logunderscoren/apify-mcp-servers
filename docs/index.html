@@ -5,6 +5,206 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hosted MCP servers for markets, jobs, papers, sports and tech news</title>
 <meta name="description" content="Five hosted MCP servers for Claude, Cursor, Codex and Windsurf. 34 public sources, no source API keys, pay per call.">
+<link rel="canonical" href="https://logunderscoren.github.io/apify-mcp-servers/">
+<link rel="alternate" type="text/plain" href="https://logunderscoren.github.io/apify-mcp-servers/llms.txt" title="MCP tool directory">
+<link rel="describedby" type="application/json" href="https://logunderscoren.github.io/apify-mcp-servers/.well-known/ai-catalog.json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebAPI"
+      ],
+      "@id": "https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp",
+      "name": "Prediction Markets & Arbitrage MCP Server",
+      "description": "Kalshi, Polymarket, Manifold & Metaculus markets with cross-venue arbitrage spreads.",
+      "url": "https://apify.com/logunderscoren/prediction-markets-arb-mcp",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Cross-platform",
+      "isAccessibleForFree": false,
+      "documentation": [
+        "https://logunderscoren.github.io/apify-mcp-servers/cards/prediction-markets-arb-mcp.json",
+        "https://logunderscoren.github.io/apify-mcp-servers/tools/prediction-markets-arb-mcp.json"
+      ],
+      "featureList": [
+        "search_markets",
+        "get_market_details",
+        "get_trending_markets",
+        "find_arbitrage_spreads",
+        "compare_event_odds",
+        "get_venue_health"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/prediction-markets-arb-mcp",
+          "name": "Per tool call for search_markets, get_market_details, get_trending_markets, find_arbitrage_spreads, compare_event_odds, get_venue_health",
+          "priceCurrency": "USD",
+          "price": "0.003"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebAPI"
+      ],
+      "@id": "https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp",
+      "name": "Remote & Direct ATS Jobs MCP Server",
+      "description": "Deduplicated remote jobs from 6 feeds plus Greenhouse, Ashby, Lever, SmartRecruiters & Recruitee.",
+      "url": "https://apify.com/logunderscoren/remote-ats-jobs-mcp",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Cross-platform",
+      "isAccessibleForFree": false,
+      "documentation": [
+        "https://logunderscoren.github.io/apify-mcp-servers/cards/remote-ats-jobs-mcp.json",
+        "https://logunderscoren.github.io/apify-mcp-servers/tools/remote-ats-jobs-mcp.json"
+      ],
+      "featureList": [
+        "search_remote_jobs",
+        "fetch_company_ats_jobs",
+        "match_jobs_to_skills",
+        "get_supported_sources",
+        "get_feed_health"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/remote-ats-jobs-mcp",
+          "name": "Per tool call for search_remote_jobs, fetch_company_ats_jobs, match_jobs_to_skills, get_supported_sources, get_feed_health",
+          "priceCurrency": "USD",
+          "price": "0.003"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebAPI"
+      ],
+      "@id": "https://logunderscoren--all-sports-live-mcp.apify.actor/mcp",
+      "name": "All-Sports Live Data & Fantasy MCP Server",
+      "description": "Live scores, standings, injuries, F1 telemetry & FPL/Sleeper trends from ESPN, NHL, MLB & OpenF1.",
+      "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Cross-platform",
+      "isAccessibleForFree": false,
+      "documentation": [
+        "https://logunderscoren.github.io/apify-mcp-servers/cards/all-sports-live-mcp.json",
+        "https://logunderscoren.github.io/apify-mcp-servers/tools/all-sports-live-mcp.json"
+      ],
+      "featureList": [
+        "get_live_scoreboard",
+        "get_standings",
+        "get_sports_news",
+        "get_f1_session_intel",
+        "get_fantasy_trending",
+        "get_sources_health"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
+          "name": "Per tool call for get_live_scoreboard, get_standings, get_sports_news, get_sources_health",
+          "priceCurrency": "USD",
+          "price": "0.003"
+        },
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
+          "name": "Per tool call for get_f1_session_intel, get_fantasy_trending",
+          "priceCurrency": "USD",
+          "price": "0.006"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebAPI"
+      ],
+      "@id": "https://logunderscoren--academic-biomed-mcp.apify.actor/mcp",
+      "name": "Academic & Biomedical Research MCP Server",
+      "description": "Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref & ClinicalTrials.gov with citation checks.",
+      "url": "https://apify.com/logunderscoren/academic-biomed-mcp",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Cross-platform",
+      "isAccessibleForFree": false,
+      "documentation": [
+        "https://logunderscoren.github.io/apify-mcp-servers/cards/academic-biomed-mcp.json",
+        "https://logunderscoren.github.io/apify-mcp-servers/tools/academic-biomed-mcp.json"
+      ],
+      "featureList": [
+        "search_papers",
+        "get_paper_by_doi",
+        "get_citation_graph",
+        "search_clinical_trials",
+        "verify_citations_batch",
+        "get_sources_health"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/academic-biomed-mcp",
+          "name": "Per tool call for search_papers, get_paper_by_doi, get_sources_health",
+          "priceCurrency": "USD",
+          "price": "0.012"
+        },
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/academic-biomed-mcp",
+          "name": "Per tool call for get_citation_graph, search_clinical_trials, verify_citations_batch",
+          "priceCurrency": "USD",
+          "price": "0.018"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebAPI"
+      ],
+      "@id": "https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp",
+      "name": "Tech News, HN, GitHub & Launches MCP Server",
+      "description": "Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters & DEV.to with dedup scoring.",
+      "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Cross-platform",
+      "isAccessibleForFree": false,
+      "documentation": [
+        "https://logunderscoren.github.io/apify-mcp-servers/cards/tech-news-launches-mcp.json",
+        "https://logunderscoren.github.io/apify-mcp-servers/tools/tech-news-launches-mcp.json"
+      ],
+      "featureList": [
+        "search_tech_news",
+        "get_hacker_news",
+        "get_github_trending",
+        "get_product_launches",
+        "get_tech_pulse",
+        "get_sources_health"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
+          "name": "Per tool call for search_tech_news, get_hacker_news, get_github_trending, get_product_launches, get_sources_health",
+          "priceCurrency": "USD",
+          "price": "0.004"
+        },
+        {
+          "@type": "Offer",
+          "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
+          "name": "Per tool call for get_tech_pulse",
+          "priceCurrency": "USD",
+          "price": "0.008"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root { color-scheme: dark; --bg:#0e0f12; --card:#16181d; --fg:#eceef2; --muted:#9aa3b2; --accent:#d95d39; --border:#262a33; }
   body { margin:0; font:15px/1.55 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); }

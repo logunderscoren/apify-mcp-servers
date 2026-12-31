@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /apify-mcp-servers/
+
+Sitemap: https://logunderscoren.github.io/apify-mcp-servers/sitemap.xml
+# Agent directory: https://logunderscoren.github.io/apify-mcp-servers/llms.txt
+# AI catalog: https://logunderscoren.github.io/apify-mcp-servers/.well-known/ai-catalog.json

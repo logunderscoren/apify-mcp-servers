@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/llms.txt</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/.well-known/ai-catalog.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/cards/prediction-markets-arb-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/tools/prediction-markets-arb-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/cards/remote-ats-jobs-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/tools/remote-ats-jobs-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/cards/all-sports-live-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/tools/all-sports-live-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/cards/academic-biomed-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/tools/academic-biomed-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/cards/tech-news-launches-mcp.json</loc></url>
+  <url><loc>https://logunderscoren.github.io/apify-mcp-servers/tools/tech-news-launches-mcp.json</loc></url>
+</urlset>
