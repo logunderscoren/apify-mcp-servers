@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.logunderscoren/prediction-markets-arb-mcp",
+  "title": "Prediction Markets & Arbitrage MCP Server",
+  "description": "Kalshi, Polymarket, Manifold & Metaculus markets with cross-venue arbitrage spreads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/logunderscoren/prediction-markets-arb-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as: Bearer <YOUR_APIFY_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

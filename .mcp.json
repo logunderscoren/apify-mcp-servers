@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "prediction-markets": {
+      "url": "https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_TOKEN}"
+      }
+    },
+    "remote-jobs": {
+      "url": "https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_TOKEN}"
+      }
+    },
+    "live-sports": {
+      "url": "https://logunderscoren--all-sports-live-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_TOKEN}"
+      }
+    },
+    "academic-biomed": {
+      "url": "https://logunderscoren--academic-biomed-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_TOKEN}"
+      }
+    },
+    "tech-news": {
+      "url": "https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.logunderscoren/academic-biomed-mcp",
+  "title": "Academic & Biomedical Research MCP Server",
+  "description": "Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref & ClinicalTrials.gov with citation checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/logunderscoren/academic-biomed-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://logunderscoren--academic-biomed-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as: Bearer <YOUR_APIFY_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

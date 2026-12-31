@@ -1,0 +1,44 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Aether",
+    "documentationUrl": "https://logunderscoren.github.io/apify-mcp-servers/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:logunderscoren.github.io:mcp:prediction-markets-arb-mcp",
+      "type": "application/mcp-server-card+json",
+      "displayName": "Prediction Markets & Arbitrage MCP Server",
+      "description": "Kalshi, Polymarket, Manifold & Metaculus markets with cross-venue arbitrage spreads.",
+      "url": "https://logunderscoren.github.io/apify-mcp-servers/cards/prediction-markets-arb-mcp.json"
+    },
+    {
+      "identifier": "urn:air:logunderscoren.github.io:mcp:remote-ats-jobs-mcp",
+      "type": "application/mcp-server-card+json",
+      "displayName": "Remote & Direct ATS Jobs MCP Server",
+      "description": "Deduplicated remote jobs from 6 feeds plus Greenhouse, Ashby, Lever, SmartRecruiters & Recruitee.",
+      "url": "https://logunderscoren.github.io/apify-mcp-servers/cards/remote-ats-jobs-mcp.json"
+    },
+    {
+      "identifier": "urn:air:logunderscoren.github.io:mcp:all-sports-live-mcp",
+      "type": "application/mcp-server-card+json",
+      "displayName": "All-Sports Live Data & Fantasy MCP Server",
+      "description": "Live scores, standings, injuries, F1 telemetry & FPL/Sleeper trends from ESPN, NHL, MLB & OpenF1.",
+      "url": "https://logunderscoren.github.io/apify-mcp-servers/cards/all-sports-live-mcp.json"
+    },
+    {
+      "identifier": "urn:air:logunderscoren.github.io:mcp:academic-biomed-mcp",
+      "type": "application/mcp-server-card+json",
+      "displayName": "Academic & Biomedical Research MCP Server",
+      "description": "Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref & ClinicalTrials.gov with citation checks.",
+      "url": "https://logunderscoren.github.io/apify-mcp-servers/cards/academic-biomed-mcp.json"
+    },
+    {
+      "identifier": "urn:air:logunderscoren.github.io:mcp:tech-news-launches-mcp",
+      "type": "application/mcp-server-card+json",
+      "displayName": "Tech News, HN, GitHub & Launches MCP Server",
+      "description": "Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters & DEV.to with dedup scoring.",
+      "url": "https://logunderscoren.github.io/apify-mcp-servers/cards/tech-news-launches-mcp.json"
+    }
+  ]
+}
