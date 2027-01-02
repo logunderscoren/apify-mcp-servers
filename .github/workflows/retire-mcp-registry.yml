@@ -1,0 +1,27 @@
+name: Retire Retired MCP Registry Servers
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  retire:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.69/mcp-publisher_linux_amd64.tar.gz | tar -xz -C /usr/local/bin mcp-publisher
+          chmod +x /usr/local/bin/mcp-publisher
+
+      - name: Authenticate via GitHub OIDC and retire dead entries
+        run: |
+          mcp-publisher login github-oidc
+          printf 'y\n' | mcp-publisher status --status deleted --all-versions \
+            --message "Retired: Apify actor repurposed to website-contact-tech-scraper" \
+            io.github.logunderscoren/tech-news-launches-mcp
+          printf 'y\n' | mcp-publisher status --status deleted --all-versions \
+            --message "Retired: Apify actor repurposed to pdf-text-markdown-extractor" \
+            io.github.logunderscoren/all-sports-live-mcp
