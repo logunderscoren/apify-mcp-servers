@@ -1,41 +1,34 @@
-# Hosted Apify MCP servers
+# Hosted Apify MCP servers & Data Actors
 
-> Five paid Model Context Protocol servers for prediction markets, jobs, sports, academic research and tech news.
+> Three paid Model Context Protocol servers for prediction markets, ATS jobs and academic research, plus two high-speed Apify batch data Actors.
 
-Use Streamable HTTP with `Authorization: Bearer <APIFY_TOKEN>`. No source API keys are required. Prices below are USD per tool call, including health checks. Apify charges separately for data transfer and compute (about $0.05/hour at 256 MB, with sleep after five idle minutes). Use `tools/list` for current schemas.
+Use Streamable HTTP with `Authorization: Bearer <APIFY_TOKEN>`. No source API keys are required. Prices below are base (FREE tier) USD per tool call and drop up to 30% on paid Apify Store plans. Use `tools/list` for current schemas.
 
 ## Prediction Markets & Arbitrage MCP Server
 
 - [Apify documentation](https://apify.com/logunderscoren/prediction-markets-arb-mcp): Kalshi, Polymarket, Manifold & Metaculus markets with cross-venue arbitrage spreads.
 - [MCP endpoint](https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp): [Server card](https://logunderscoren.github.io/apify-mcp-servers/cards/prediction-markets-arb-mcp.json)
-- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/prediction-markets-arb-mcp.json): $0.003 per call for `search_markets`, `get_market_details`, `get_trending_markets`, `find_arbitrage_spreads`, `compare_event_odds`, `get_venue_health`
+- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/prediction-markets-arb-mcp.json): $0.002 per call for `search_markets`, `get_market_details`, `get_trending_markets`, `find_arbitrage_spreads`, `compare_event_odds`, `get_venue_health`
 
 ## Remote & Direct ATS Jobs MCP Server
 
 - [Apify documentation](https://apify.com/logunderscoren/remote-ats-jobs-mcp): Deduplicated remote jobs from 6 feeds plus Greenhouse, Ashby, Lever, SmartRecruiters & Recruitee.
 - [MCP endpoint](https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp): [Server card](https://logunderscoren.github.io/apify-mcp-servers/cards/remote-ats-jobs-mcp.json)
-- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/remote-ats-jobs-mcp.json): $0.003 per call for `search_remote_jobs`, `fetch_company_ats_jobs`, `match_jobs_to_skills`, `get_supported_sources`, `get_feed_health`
-
-## All-Sports Live Data & Fantasy MCP Server
-
-- [Apify documentation](https://apify.com/logunderscoren/all-sports-live-mcp): Live scores, standings, injuries, F1 telemetry & FPL/Sleeper trends from ESPN, NHL, MLB & OpenF1.
-- [MCP endpoint](https://logunderscoren--all-sports-live-mcp.apify.actor/mcp): [Server card](https://logunderscoren.github.io/apify-mcp-servers/cards/all-sports-live-mcp.json)
-- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/all-sports-live-mcp.json): $0.003 per call for `get_live_scoreboard`, `get_standings`, `get_sports_news`, `get_sources_health`; $0.006 per call for `get_f1_session_intel`, `get_fantasy_trending`
+- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/remote-ats-jobs-mcp.json): $0.002 per call for `search_remote_jobs`, `fetch_company_ats_jobs`, `match_jobs_to_skills`, `get_supported_sources`, `get_feed_health`
 
 ## Academic & Biomedical Research MCP Server
 
 - [Apify documentation](https://apify.com/logunderscoren/academic-biomed-mcp): Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref & ClinicalTrials.gov with citation checks.
 - [MCP endpoint](https://logunderscoren--academic-biomed-mcp.apify.actor/mcp): [Server card](https://logunderscoren.github.io/apify-mcp-servers/cards/academic-biomed-mcp.json)
-- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/academic-biomed-mcp.json): $0.012 per call for `search_papers`, `get_paper_by_doi`, `get_sources_health`; $0.018 per call for `get_citation_graph`, `search_clinical_trials`, `verify_citations_batch`
+- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/academic-biomed-mcp.json): $0.005 per call for `search_papers`, `get_paper_by_doi`, `get_sources_health`; $0.010 per call for `get_citation_graph`, `search_clinical_trials`, `verify_citations_batch`
 
-## Tech News, HN, GitHub & Launches MCP Server
+## Companion Apify Batch Data Actors
 
-- [Apify documentation](https://apify.com/logunderscoren/tech-news-launches-mcp): Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters & DEV.to with dedup scoring.
-- [MCP endpoint](https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp): [Server card](https://logunderscoren.github.io/apify-mcp-servers/cards/tech-news-launches-mcp.json)
-- [Tool input schemas](https://logunderscoren.github.io/apify-mcp-servers/tools/tech-news-launches-mcp.json): $0.004 per call for `search_tech_news`, `get_hacker_news`, `get_github_trending`, `get_product_launches`, `get_sources_health`; $0.008 per call for `get_tech_pulse`
+- [Website Contact Details, Email & Tech Stack Scraper](https://apify.com/logunderscoren/website-contact-tech-scraper): Extract verified emails (MX/SPF/DMARC), phones, 11 socials, and 85+ technologies & ad pixels from websites or Google Maps datasets ($0.60/1K).
+- [PDF Text & Markdown Extractor](https://apify.com/logunderscoren/pdf-text-markdown-extractor): Bulk PDF & arXiv URLs to clean LLM-ready Markdown, plain text, per-page JSON, tables & RAG chunks ($0.80/1K).
 
 ## Setup and discovery
 
 - [Connection guide](https://github.com/logunderscoren/apify-mcp-servers#connect-in-60-seconds): Claude Code, Codex, Cursor and Windsurf
-- [AI catalog](https://logunderscoren.github.io/apify-mcp-servers/.well-known/ai-catalog.json): All five MCP server cards
+- [AI catalog](https://logunderscoren.github.io/apify-mcp-servers/.well-known/ai-catalog.json): All three MCP server cards
 - [Site](https://logunderscoren.github.io/apify-mcp-servers/): Setup and compute charges

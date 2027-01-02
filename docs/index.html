@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hosted MCP servers for markets, jobs, papers, sports and tech news</title>
-<meta name="description" content="Five hosted MCP servers for Claude, Cursor, Codex and Windsurf. 34 public sources, no source API keys, pay per call.">
+<title>Hosted MCP servers &amp; Apify Data Actors — markets, ATS jobs, papers, contacts &amp; PDFs</title>
+<meta name="description" content="Three hosted MCP servers (21 public sources) plus fast Apify B2B Contact/Tech Stack and Bulk PDF-to-Markdown Actors. No source API keys, pay per event.">
 <link rel="canonical" href="https://logunderscoren.github.io/apify-mcp-servers/">
 <link rel="alternate" type="text/plain" href="https://logunderscoren.github.io/apify-mcp-servers/llms.txt" title="MCP tool directory">
 <link rel="describedby" type="application/json" href="https://logunderscoren.github.io/apify-mcp-servers/.well-known/ai-catalog.json">
@@ -13,10 +13,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": [
-        "SoftwareApplication",
-        "WebAPI"
-      ],
+      "@type": ["SoftwareApplication", "WebAPI"],
       "@id": "https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp",
       "name": "Prediction Markets & Arbitrage MCP Server",
       "description": "Kalshi, Polymarket, Manifold & Metaculus markets with cross-venue arbitrage spreads.",
@@ -28,29 +25,16 @@
         "https://logunderscoren.github.io/apify-mcp-servers/cards/prediction-markets-arb-mcp.json",
         "https://logunderscoren.github.io/apify-mcp-servers/tools/prediction-markets-arb-mcp.json"
       ],
-      "featureList": [
-        "search_markets",
-        "get_market_details",
-        "get_trending_markets",
-        "find_arbitrage_spreads",
-        "compare_event_odds",
-        "get_venue_health"
-      ],
-      "offers": [
-        {
-          "@type": "Offer",
-          "url": "https://apify.com/logunderscoren/prediction-markets-arb-mcp",
-          "name": "Per tool call for search_markets, get_market_details, get_trending_markets, find_arbitrage_spreads, compare_event_odds, get_venue_health",
-          "priceCurrency": "USD",
-          "price": "0.003"
-        }
-      ]
+      "offers": [{
+        "@type": "Offer",
+        "url": "https://apify.com/logunderscoren/prediction-markets-arb-mcp",
+        "name": "Per MCP tool call (base FREE tier)",
+        "priceCurrency": "USD",
+        "price": "0.002"
+      }]
     },
     {
-      "@type": [
-        "SoftwareApplication",
-        "WebAPI"
-      ],
+      "@type": ["SoftwareApplication", "WebAPI"],
       "@id": "https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp",
       "name": "Remote & Direct ATS Jobs MCP Server",
       "description": "Deduplicated remote jobs from 6 feeds plus Greenhouse, Ashby, Lever, SmartRecruiters & Recruitee.",
@@ -62,69 +46,16 @@
         "https://logunderscoren.github.io/apify-mcp-servers/cards/remote-ats-jobs-mcp.json",
         "https://logunderscoren.github.io/apify-mcp-servers/tools/remote-ats-jobs-mcp.json"
       ],
-      "featureList": [
-        "search_remote_jobs",
-        "fetch_company_ats_jobs",
-        "match_jobs_to_skills",
-        "get_supported_sources",
-        "get_feed_health"
-      ],
-      "offers": [
-        {
-          "@type": "Offer",
-          "url": "https://apify.com/logunderscoren/remote-ats-jobs-mcp",
-          "name": "Per tool call for search_remote_jobs, fetch_company_ats_jobs, match_jobs_to_skills, get_supported_sources, get_feed_health",
-          "priceCurrency": "USD",
-          "price": "0.003"
-        }
-      ]
+      "offers": [{
+        "@type": "Offer",
+        "url": "https://apify.com/logunderscoren/remote-ats-jobs-mcp",
+        "name": "Per MCP tool call (base FREE tier)",
+        "priceCurrency": "USD",
+        "price": "0.002"
+      }]
     },
     {
-      "@type": [
-        "SoftwareApplication",
-        "WebAPI"
-      ],
-      "@id": "https://logunderscoren--all-sports-live-mcp.apify.actor/mcp",
-      "name": "All-Sports Live Data & Fantasy MCP Server",
-      "description": "Live scores, standings, injuries, F1 telemetry & FPL/Sleeper trends from ESPN, NHL, MLB & OpenF1.",
-      "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Cross-platform",
-      "isAccessibleForFree": false,
-      "documentation": [
-        "https://logunderscoren.github.io/apify-mcp-servers/cards/all-sports-live-mcp.json",
-        "https://logunderscoren.github.io/apify-mcp-servers/tools/all-sports-live-mcp.json"
-      ],
-      "featureList": [
-        "get_live_scoreboard",
-        "get_standings",
-        "get_sports_news",
-        "get_f1_session_intel",
-        "get_fantasy_trending",
-        "get_sources_health"
-      ],
-      "offers": [
-        {
-          "@type": "Offer",
-          "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
-          "name": "Per tool call for get_live_scoreboard, get_standings, get_sports_news, get_sources_health",
-          "priceCurrency": "USD",
-          "price": "0.003"
-        },
-        {
-          "@type": "Offer",
-          "url": "https://apify.com/logunderscoren/all-sports-live-mcp",
-          "name": "Per tool call for get_f1_session_intel, get_fantasy_trending",
-          "priceCurrency": "USD",
-          "price": "0.006"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "SoftwareApplication",
-        "WebAPI"
-      ],
+      "@type": ["SoftwareApplication", "WebAPI"],
       "@id": "https://logunderscoren--academic-biomed-mcp.apify.actor/mcp",
       "name": "Academic & Biomedical Research MCP Server",
       "description": "Search OpenAlex, arXiv, PubMed, Europe PMC, Crossref & ClinicalTrials.gov with citation checks.",
@@ -136,69 +67,20 @@
         "https://logunderscoren.github.io/apify-mcp-servers/cards/academic-biomed-mcp.json",
         "https://logunderscoren.github.io/apify-mcp-servers/tools/academic-biomed-mcp.json"
       ],
-      "featureList": [
-        "search_papers",
-        "get_paper_by_doi",
-        "get_citation_graph",
-        "search_clinical_trials",
-        "verify_citations_batch",
-        "get_sources_health"
-      ],
       "offers": [
         {
           "@type": "Offer",
           "url": "https://apify.com/logunderscoren/academic-biomed-mcp",
-          "name": "Per tool call for search_papers, get_paper_by_doi, get_sources_health",
+          "name": "Per search call (base FREE tier)",
           "priceCurrency": "USD",
-          "price": "0.012"
+          "price": "0.005"
         },
         {
           "@type": "Offer",
           "url": "https://apify.com/logunderscoren/academic-biomed-mcp",
-          "name": "Per tool call for get_citation_graph, search_clinical_trials, verify_citations_batch",
+          "name": "Per deep citation intel or clinical trials call (base FREE tier)",
           "priceCurrency": "USD",
-          "price": "0.018"
-        }
-      ]
-    },
-    {
-      "@type": [
-        "SoftwareApplication",
-        "WebAPI"
-      ],
-      "@id": "https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp",
-      "name": "Tech News, HN, GitHub & Launches MCP Server",
-      "description": "Google News, Hacker News, GitHub new repos, Product Hunt, Lobsters & DEV.to with dedup scoring.",
-      "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Cross-platform",
-      "isAccessibleForFree": false,
-      "documentation": [
-        "https://logunderscoren.github.io/apify-mcp-servers/cards/tech-news-launches-mcp.json",
-        "https://logunderscoren.github.io/apify-mcp-servers/tools/tech-news-launches-mcp.json"
-      ],
-      "featureList": [
-        "search_tech_news",
-        "get_hacker_news",
-        "get_github_trending",
-        "get_product_launches",
-        "get_tech_pulse",
-        "get_sources_health"
-      ],
-      "offers": [
-        {
-          "@type": "Offer",
-          "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
-          "name": "Per tool call for search_tech_news, get_hacker_news, get_github_trending, get_product_launches, get_sources_health",
-          "priceCurrency": "USD",
-          "price": "0.004"
-        },
-        {
-          "@type": "Offer",
-          "url": "https://apify.com/logunderscoren/tech-news-launches-mcp",
-          "name": "Per tool call for get_tech_pulse",
-          "priceCurrency": "USD",
-          "price": "0.008"
+          "price": "0.010"
         }
       ]
     }
@@ -210,6 +92,7 @@
   body { margin:0; font:15px/1.55 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); }
   main { max-width:920px; margin:0 auto; padding:48px 20px; }
   h1 { font-size:28px; margin:0 0 8px; }
+  h2.section { font-size:19px; margin:32px 0 14px; }
   p.lead { color:var(--muted); margin:0 0 28px; }
   #setup { margin-bottom:16px; }
   pre { overflow-x:auto; padding:14px; background:#0b0c0f; border-radius:6px; }
@@ -229,7 +112,7 @@
 <body>
 <main>
   <h1>Live data for your AI agent</h1>
-  <p class="lead">Five hosted MCP servers for prediction markets, jobs, research papers, sports and tech news. No source API keys. One Apify token connects all five, and Apify's free plan includes $5 of credit a month.</p>
+  <p class="lead">Three hosted MCP servers for prediction markets, ATS jobs and academic research — plus two high-speed Apify B2B &amp; RAG data Actors. No source API keys. One Apify token connects everything.</p>
   <section class="card" id="setup">
     <h2>Connect Claude Code</h2>
     <p>Set <code>APIFY_TOKEN</code> in your shell, then connect the jobs server.</p>
@@ -239,13 +122,13 @@
     <div class="links">
       <a href="https://console.apify.com/settings/integrations">Get your token</a>
       <a href="https://github.com/logunderscoren/apify-mcp-servers#connect-in-60-seconds">Cursor, Codex and Windsurf setup</a>
-      <a href="https://github.com/logunderscoren/apify-mcp-servers#five-prompts-to-try-first">Prompts to try</a>
+      <a href="https://github.com/logunderscoren/apify-mcp-servers#three-prompts-to-try-first">Prompts to try</a>
     </div>
   </section>
   <div class="grid">
     <section class="card">
       <h2>Where do Polymarket and Kalshi disagree?</h2>
-      <p>Matches the same question across venues and subtracts estimated fees. Also covers Manifold and Metaculus. $0.003 per call.</p>
+      <p>Matches the same question across venues and subtracts estimated fees. Also covers Manifold and Metaculus. From $0.002 per call (up to 30% off on Store plans).</p>
       <code>https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/prediction-markets-arb-mcp">Apify Store</a>
@@ -254,7 +137,7 @@
     </section>
     <section class="card">
       <h2>Jobs straight from company boards</h2>
-      <p>Greenhouse, Ashby, Lever, SmartRecruiters and Recruitee, plus 6 remote feeds, deduplicated and scored against your skills. $0.003 per call.</p>
+      <p>Greenhouse, Ashby, Lever, SmartRecruiters and Recruitee, plus 6 remote feeds, deduplicated and scored against your skills. From $0.002 per call ($0.50/1K batch).</p>
       <code>https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/remote-ats-jobs-mcp">Apify Store</a>
@@ -262,38 +145,38 @@
       </div>
     </section>
     <section class="card">
-      <h2>Scores, standings and injuries</h2>
-      <p>NBA, NFL, MLB, NHL, Premier League, UFC and F1, plus FPL and Sleeper fantasy trends. From $0.003 per call.</p>
-      <code>https://logunderscoren--all-sports-live-mcp.apify.actor/mcp</code>
-      <div class="links">
-        <a href="https://apify.com/logunderscoren/all-sports-live-mcp">Apify Store</a>
-        <a href="https://glama.ai/mcp/connectors/io.github.logunderscoren/all-sports-live-mcp"><img src="https://glama.ai/mcp/connectors/io.github.logunderscoren/all-sports-live-mcp/badges/score.svg" alt="Glama connector score"> Glama connector</a>
-      </div>
-    </section>
-    <section class="card">
       <h2>Check 25 citations in one call</h2>
-      <p>Flags references that need checking. Also searches OpenAlex, arXiv, PubMed, Europe PMC, Crossref and ClinicalTrials.gov. From $0.012 per call.</p>
+      <p>Flags references that need checking. Also searches OpenAlex, arXiv, PubMed, Europe PMC, Crossref and ClinicalTrials.gov. From $0.005 per call ($0.60/1K batch).</p>
       <code>https://logunderscoren--academic-biomed-mcp.apify.actor/mcp</code>
       <div class="links">
         <a href="https://apify.com/logunderscoren/academic-biomed-mcp">Apify Store</a>
         <a href="https://glama.ai/mcp/connectors/io.github.logunderscoren/academic-biomed-mcp"><img src="https://glama.ai/mcp/connectors/io.github.logunderscoren/academic-biomed-mcp/badges/score.svg" alt="Glama connector score"> Glama connector</a>
       </div>
     </section>
+  </div>
+
+  <h2 class="section">Companion Apify Data &amp; RAG Actors</h2>
+  <div class="grid">
     <section class="card">
-      <h2>Six tech news sources in one call</h2>
-      <p>Hacker News, GitHub, Product Hunt, Google News, Lobsters and DEV.to, merged and ranked. From $0.004 per call.</p>
-      <code>https://logunderscoren--tech-news-launches-mcp.apify.actor/mcp</code>
+      <h2>Website Contact Details, Email &amp; Tech Stack Scraper ($0.60/1K)</h2>
+      <p>Extract emails (Cloudflare decode + DNS MX/SPF/DMARC), phones, 11 socials, and 85+ technologies &amp; ad pixels from URLs or Google Maps datasets. Unreachable sites are free.</p>
       <div class="links">
-        <a href="https://apify.com/logunderscoren/tech-news-launches-mcp">Apify Store</a>
-        <a href="https://glama.ai/mcp/connectors/io.github.logunderscoren/tech-news-launches-mcp"><img src="https://glama.ai/mcp/connectors/io.github.logunderscoren/tech-news-launches-mcp/badges/score.svg" alt="Glama connector score"> Glama connector</a>
+        <a href="https://apify.com/logunderscoren/website-contact-tech-scraper">Apify Store</a>
+        <a href="https://github.com/logunderscoren/apify-website-contact-tech-scraper">GitHub &amp; n8n template</a>
+      </div>
+    </section>
+    <section class="card">
+      <h2>PDF Text &amp; Markdown Extractor ($0.80/1K)</h2>
+      <p>Bulk PDF &amp; arXiv URLs to clean LLM-ready Markdown, plain text, per-page JSON, structured tables &amp; overlapping RAG chunks. Failed downloads are free.</p>
+      <div class="links">
+        <a href="https://apify.com/logunderscoren/pdf-text-markdown-extractor">Apify Store</a>
+        <a href="https://github.com/logunderscoren/apify-pdf-text-markdown-extractor">GitHub &amp; n8n template</a>
       </div>
     </section>
   </div>
-  <p>Prices are per tool call. Single-tenant compute adds about $0.05 an hour at 256 MB while a server is awake ($0.20 per compute unit). Servers sleep after 5 idle minutes.</p>
+
   <footer>
-    <a href="https://github.com/logunderscoren/apify-mcp-servers">GitHub catalog &amp; Official MCP Registry manifests</a> ·
-    <a href="https://dev.to/logan_donnelly_2016570774/five-pay-per-call-mcp-servers-in-256-mb-python-containers-how-they-work-and-what-they-cost-5eg7">Architecture &amp; pricing write-up</a>
-    <br><small>Also by the author · <a href="https://logunderscoren.github.io/halftime-lab/">Halftime Lab</a> for browser-based loop effects</small>
+    <a href="https://github.com/logunderscoren/apify-mcp-servers">GitHub catalog &amp; Official MCP Registry manifests</a>
   </footer>
 </main>
 </body>

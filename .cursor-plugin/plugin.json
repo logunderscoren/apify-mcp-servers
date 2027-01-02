@@ -1,8 +1,8 @@
 {
   "name": "aether-apify-mcp",
   "displayName": "Aether MCP Servers",
-  "version": "1.0.0",
-  "description": "Search jobs, research papers and tech news, compare prediction markets and track live sports. Requires an Apify token and uses pay-per-call billing.",
+  "version": "1.1.0",
+  "description": "Search ATS & remote jobs, academic research papers, and compare Kalshi/Polymarket prediction markets. Requires an Apify token and uses pay-per-call billing.",
   "author": {
     "name": "logunderscoren"
   },
